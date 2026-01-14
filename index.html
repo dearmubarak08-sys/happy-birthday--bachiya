@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Birthday </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LAYER 1 -->
+    <div class="layer active" id="layer1">
+        <h1>🎂 It's Your Birthday</h1>
+        <img src="WhatsApp Image 2026-01-14 at 11.45.03 AM (2).jpeg" class="main-img">
+        <p class="quote">"You're the most beautiful girl."</p>
+        <button onclick="nextLayer(2)">Start Celebration ▶</button>
+    </div>
+
+    <!-- LAYER 2 -->
+    <div class="layer" id="layer2">
+        <h1>🎵 Beautiful Memories</h1>
+        <div class="gallery">
+            <img src="WhatsApp Image 2026-01-14 at 11.44.57 AM.jpeg">
+            <img src="WhatsApp Image 2026-01-14 at 11.45.00 AM (2).jpeg">
+        </div>
+        <button onclick="openGallery()">View Photos 📸</button>
+        <button onclick="nextLayer(3)">Next ▶</button>
+    </div>
+
+    <!-- LAYER 3 -->
+    <div class="layer" id="layer3">
+        <h1>❤️ Happy Birthday Bachiya</h1>
+        <img src="WhatsApp Image 2026-01-14 at 11.45.02 AM (3).jpeg" class="main-img">
+        <p>You are very special 💕</p>
+        <button onclick="nextLayer(4)">Read Message 💌</button>
+    </div>
+
+    <!-- LAYER 4 -->
+    <div class="layer" id="layer4">
+        <h1>⭐ Special Message</h1>
+        <p class="message">
+            May your life be full of happiness and smiles 💖
+        </p>
+        <button onclick="openGallery()">Gallery 📷</button>
+        <button onclick="restart()">Restart 🔄</button>
+    </div>
+
+</div>
+
+<!-- MODAL GALLERY -->
+<div id="photoModal" class="modal">
+    <div class="modal-box">
+        <div class="modal-header">
+            <span>📸 Photo Gallery</span>
+            <button class="back-btn" onclick="closeGallery()">✖</button>
+        </div>
+
+        <div class="modal-gallery"></div>
+    </div>
+</div>
+
+<audio id="bgMusic" loop>
+    <source src="HAPPY Birthday Song, Happy Birthday to You - Happy Birthday Song with Names.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
